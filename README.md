@@ -1,6 +1,6 @@
-# Horizon Zero TP
+# Horizon Zero TP: The Paper Wilds
 
-[Play Paper Wilds in your browser](https://robynellis.github.io/horizon-zero-tp/)
+[Play Horizon Zero TP: The Paper Wilds in your browser](https://robynellis.github.io/horizon-zero-tp/)
 
 A free, unofficial fan game. Enter the Paper Wilds, scavenge TP, and recover three guardian cores to open the Bulkheaven vault. The current Unreal Engine game runs on the player's GPU using WebGPU and WebAssembly. For the best experience, use a desktop browser with hardware acceleration, a keyboard, and a mouse.
 
