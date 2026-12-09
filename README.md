@@ -10,11 +10,12 @@ The same link serves the game on every platform. The browser needs WebGPU, WebAs
 
 | Platform | Play status |
 | --- | --- |
-| macOS | Tested on Apple Silicon. Desktop Chrome passed movement, throwing, and map checks. Safari 27.2 loaded Paper Wilds and rendered past 120 frames. One lighting shader reported a Metal compilation error during the Safari test. |
-| Windows 11 | Gameplay confirmed in Microsoft Edge on a physical Alienware PC. |
-| Windows 11 ARM in Parallels | Edge 151 and Chrome 159 loaded the game package, but neither could obtain a WebGPU adapter in the tested VM. |
-| Linux | May work when the browser and graphics driver expose the required features. Gameplay on Linux has yet to be verified. |
-| Phones and tablets | Experimental on iOS, iPadOS, and Android. The project includes virtual joysticks, but some actions use the keyboard or mouse. A full touchscreen play session has yet to be verified. |
+| Windows 11 x86_64 | Gameplay confirmed in Microsoft Edge. |
+| Windows 11 ARM | Tested in a Parallels VM. Edge 151 and Chrome 159 loaded the game files, but neither could obtain a WebGPU adapter. Gameplay on native ARM hardware remains unverified. |
+| macOS on Apple Silicon | Movement, throwing, and the map worked in Chrome. Safari 27.2 rendered Paper Wilds for over 120 frames, with one lighting shader compilation error. |
+| Linux x86_64 | Untested. |
+| Linux ARM | Untested. |
+| Mobile (iOS, iPadOS, Android) | Touchscreen play is experimental. The game includes virtual joysticks, but some actions require a keyboard or mouse. A full touch-only playthrough remains unverified. |
 
 ## Controls
 
